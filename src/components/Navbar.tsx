@@ -1,5 +1,6 @@
 import { Menu, X } from 'lucide-react';
 import { useState } from 'react';
+import { LOGO_URL } from '../data/petEpoqueData';
 
 interface NavbarProps {
   onBookClick: () => void;
@@ -35,7 +36,7 @@ export default function Navbar({ onBookClick }: NavbarProps) {
           className="flex items-center shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D40874] rounded-sm"
         >
           <img
-            src="/assets/aistudio/Pet_Epoque_Grooming_Logo_3812024a.png"
+            src={LOGO_URL}
             alt="Pet Epoque Grooming — Dog & Cat Grooming, Boarding, Pet Day Care"
             className="h-12 sm:h-14 w-auto object-contain"
           />

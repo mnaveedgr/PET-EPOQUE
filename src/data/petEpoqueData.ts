@@ -1,3 +1,13 @@
+import heroSalonImg from '../assets/images/hero_pet_epoque_salon_1797616262311.jpg';
+import europeanStylingImg from '../assets/images/slider_european_styling_1797616261524.jpg';
+import spaHydrotherapyImg from '../assets/images/slider_spa_hydrotherapy_1797616262898.jpg';
+import asianFusionMalteseImg from '../assets/images/gallery_asian_fusion_maltese_1797616261479.jpg';
+import felineCareImg from '../assets/images/gallery_feline_care_1797616264218.jpg';
+import boutiqueCollectionImg from '../assets/images/gallery_boutique_collection_1797616262010.jpg';
+
+export const LOGO_URL = `${import.meta.env.BASE_URL}assets/aistudio/Pet_Epoque_Grooming_Logo_3812024a.png`;
+export const BOUTIQUE_IMAGE_URL = boutiqueCollectionImg;
+
 export interface HeroSlide {
   id: string;
   indexLabel: string;
@@ -80,7 +90,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     title: 'Sculpted coat artistry for dogs and cats',
     subtitle:
       'Signature Korean and Japanese teddy-bear silhouettes, plush leg columns, and calm one-on-one handling in Flagami.',
-    image: '/src/assets/images/hero_pet_epoque_salon_1797616262311.jpg',
+    image: heroSalonImg,
     alt: 'Apricot toy poodle with rounded Asian fusion teddy bear trim sitting on a sunlit travertine grooming table at Pet Epoque',
     technique: 'Hand-scissored round facial framing & plush body silhouette',
   },
@@ -91,7 +101,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     title: 'Crisp lines tailored to every breed standard',
     subtitle:
       'From hand-stripped wire coats to balanced show-inspired trims, every cut honors your companion’s natural structure.',
-    image: '/src/assets/images/slider_european_styling_1797616261524.jpg',
+    image: europeanStylingImg,
     alt: 'Silver miniature schnauzer standing on a stone plinth with crisp European breed-standard coat and furnishings',
     technique: 'Precision clipper blending & sculpted furnishings',
   },
@@ -102,7 +112,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     title: 'Gentle bath rituals for sensitive coats and senior pets',
     subtitle:
       'Eucalyptus, oatmeal, and chamomile botanical washes paired with unhurried drying and skin-soothing conditioning.',
-    image: '/src/assets/images/slider_spa_hydrotherapy_1797616262898.jpg',
+    image: spaHydrotherapyImg,
     alt: 'White Bichon Frise relaxing in a warm botanical bubble bath beside eucalyptus and apothecary shampoo bottles',
     technique: 'Warm micro-bubble soak & botanical oat conditioning',
   },
@@ -115,7 +125,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
     category: 'Asian Fusion',
     subject: 'Maltese · Korean Fusion',
     dateLabel: 'Featured Portfolio',
-    image: '/src/assets/images/gallery_asian_fusion_maltese_1797616261479.jpg',
+    image: asianFusionMalteseImg,
     alt: 'Snow-white Maltese dog styled in a rounded Korean Asian fusion cut wearing a forest green linen bow',
     aspect: 'wide',
     stylistNote:
@@ -128,7 +138,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
     category: 'Asian Fusion',
     subject: 'Toy Poodle · Teddy Bear Cut',
     dateLabel: 'Salon Transformation',
-    image: '/src/assets/images/hero_pet_epoque_salon_1797616262311.jpg',
+    image: heroSalonImg,
     alt: 'Apricot toy poodle with balanced spherical head and plush legs resting on a travertine table',
     aspect: 'standard',
     stylistNote:
@@ -141,7 +151,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
     category: 'European Craft',
     subject: 'Miniature Schnauzer · Breed Cut',
     dateLabel: 'Breed Standard',
-    image: '/src/assets/images/slider_european_styling_1797616261524.jpg',
+    image: europeanStylingImg,
     alt: 'Silver miniature schnauzer with sharp European coat lines and clean brow furnishings',
     aspect: 'standard',
     stylistNote:
@@ -154,7 +164,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
     category: 'Spa & Feline',
     subject: 'Bichon Frise · Hydrotherapy',
     dateLabel: 'Spa Ritual',
-    image: '/src/assets/images/slider_spa_hydrotherapy_1797616262898.jpg',
+    image: spaHydrotherapyImg,
     alt: 'White Bichon Frise resting peacefully in a porcelain spa tub with botanical microbubbles',
     aspect: 'wide',
     stylistNote:
@@ -167,7 +177,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
     category: 'Spa & Feline',
     subject: 'Silver Persian · Feline Care',
     dateLabel: 'Quiet Feline Suite',
-    image: '/src/assets/images/gallery_feline_care_1797616264218.jpg',
+    image: felineCareImg,
     alt: 'Silver shaded Persian cat with brushed, silky long coat relaxing on an oatmeal linen cushion',
     aspect: 'standard',
     stylistNote:
@@ -180,7 +190,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
     category: 'Boutique',
     subject: 'Flagami Pet Boutique',
     dateLabel: 'In-Salon Collection',
-    image: '/src/assets/images/gallery_boutique_collection_1797616262010.jpg',
+    image: boutiqueCollectionImg,
     alt: 'Full-grain leather collars, solid brass leashes, botanical coat mists, and wool blankets on limestone shelves',
     aspect: 'standard',
     stylistNote:

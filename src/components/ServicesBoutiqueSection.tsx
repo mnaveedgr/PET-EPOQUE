@@ -1,6 +1,6 @@
 import { ArrowRight, Check } from 'lucide-react';
 import { useState } from 'react';
-import { BOUTIQUE_ITEMS, GROOMING_SERVICES } from '../data/petEpoqueData';
+import { BOUTIQUE_IMAGE_URL, BOUTIQUE_ITEMS, GROOMING_SERVICES } from '../data/petEpoqueData';
 
 interface ServicesBoutiqueSectionProps {
   onSelectServiceForBooking: (serviceTitle: string) => void;
@@ -170,7 +170,7 @@ export default function ServicesBoutiqueSection({
                   </div>
                 ) : (
                   <img
-                    src="/src/assets/images/gallery_boutique_collection_1797616262010.jpg"
+                    src={BOUTIQUE_IMAGE_URL}
                     alt="Handcrafted leather dog collars, solid brass leashes, and botanical coat mists on limestone boutique shelves"
                     referrerPolicy="no-referrer"
                     onError={() => setBoutiqueFailed(true)}

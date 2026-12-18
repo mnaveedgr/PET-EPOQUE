@@ -9,7 +9,7 @@ import Navbar from './components/Navbar';
 import PhotoGallerySection from './components/PhotoGallerySection';
 import ReviewsAndBooking from './components/ReviewsAndBooking';
 import ServicesBoutiqueSection from './components/ServicesBoutiqueSection';
-import { SALON_INFO } from './data/petEpoqueData';
+import { LOGO_URL, SALON_INFO } from './data/petEpoqueData';
 
 export default function App() {
   const [selectedService, setSelectedService] = useState(
@@ -70,7 +70,7 @@ export default function App() {
               className="shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D40874] rounded-sm"
             >
               <img
-                src="/assets/aistudio/Pet_Epoque_Grooming_Logo_3812024a.png"
+                src={LOGO_URL}
                 alt="Pet Epoque Grooming — Peluqueria de Perros, Gatos y conejos"
                 className="h-20 w-auto object-contain"
               />
