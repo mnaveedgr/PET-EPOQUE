@@ -1,0 +1,6 @@
+{
+  "name": "Pet Epoque — Miami Pet Grooming Atelier & Boutique",
+  "description": "Luxury dog and cat grooming salon in Miami specializing in Asian Fusion styling, European breed cuts, botanical spa treatments, daycare, boarding, and curated boutique essentials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
